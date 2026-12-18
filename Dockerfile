@@ -1,4 +1,4 @@
-FROM --platform=$BUILDPLATFORM dhi.io/golang:1.27.5-alpine3.24-dev@sha256:911fafd8bbc3866c6b27f5504e2459cc2ea98d7cf9b28168f7a585dc914dd95d AS builder
+FROM --platform=$BUILDPLATFORM dhi.io/golang:1.27.5-alpine3.24-dev@sha256:b900b1a312678e98d49f845701cd1b3e4518557dbe581b0c482a19c9c5b4b534 AS builder
 
 ARG VERSION=0.0.0
 ARG GIT_COMMIT=unknown
