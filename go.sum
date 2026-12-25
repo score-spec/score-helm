@@ -35,8 +35,8 @@ github.com/rogpeppe/go-internal v1.12.0/go.mod h1:E+RYuTGaKKdloAfM02xzb0FW3Paa99
 github.com/russross/blackfriday/v2 v2.1.0/go.mod h1:+Rmxgy9KzJVeS9/2gXHxylqXiyQDYRxCVz55jmeOWTM=
 github.com/santhosh-tekuri/jsonschema/v5 v5.3.1 h1:lZUw3E0/J3roVtGQ+SCrUrg3ON6NgVqpn3+iol9aGu4=
 github.com/santhosh-tekuri/jsonschema/v5 v5.3.1/go.mod h1:uToXkOrWAZ6/Oc07xWQrPOhJotwFIyu2bBVN41fcDUY=
-github.com/score-spec/score-go v1.24.0 h1:lz0C+Dgk72OQjzc33Ex0cnkYOFeYhCzhXW0l/07iyRg=
-github.com/score-spec/score-go v1.24.0/go.mod h1:CBt6evg/GniIroIMNzlWWUoJ3ujXP03A0uHd9Mtq5EM=
+github.com/score-spec/score-go v1.25.0 h1:R0dNQkb9t4FuQB9mJkukqFUr/eqGu4KbKmqFX7zV7TI=
+github.com/score-spec/score-go v1.25.0/go.mod h1:RXEA3/lZFvkClI6I3TH1cnF+9Ujxoqj1TTVT9IVjh5Q=
 github.com/shopspring/decimal v1.6.0 h1:DcTwjCj4tJPLuGZYsR9W0hyX9pQwMIkdo26Ig1T9xX4=
 github.com/shopspring/decimal v1.6.0/go.mod h1:gawqmDU56v4yIKSwfBSFip1HdCCXN8/+DMd9qYNcwME=
 github.com/spf13/cast v1.10.0 h1:h2x0u2shc1QuLHfxi+cTJvs30+ZAHOGRic8uyGTDWxY=
